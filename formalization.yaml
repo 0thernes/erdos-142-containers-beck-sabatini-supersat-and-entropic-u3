@@ -1,0 +1,43 @@
+schema_version: "1.0"
+project: "erdos-142-containers-beck-sabatini-supersat-and-entropic-u3"
+version: "1.0.0"
+date: "2026-12-23"
+author:
+  name: "Alexander Stephen Donahue"
+  orcid: "0009-0006-8168-9648"
+  affiliation: "Independent Researcher, Spokane, Washington, USA"
+  email: "0_0@0thernes.art"
+license:
+  code: "Apache-2.0"
+  documentation: "CC-BY-4.0"
+lean:
+  toolchain: "leanprover/lean4:v4.36.0"
+  mathlib_dependency: false
+  auto_implicit: false
+  warning_as_error: true
+  root_module: "FrontierSplit"
+  challenge_module: "Challenge"
+  solution_module: "Solution"
+  axiom_audit_module: "VerifyAxioms"
+  permitted_axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  forbidden_axioms:
+    - "sorryAx"
+    - "Lean.ofReduceBool"
+    - "Lean.trustCompiler"
+  audited_targets: 69
+  palomar_specs: 15
+  paired_controls: 10
+  total_lean_lines: 9714
+  total_theorems: 294
+epistemic_status:
+  peer_reviewed: false
+  grand_mega_atlas_problems_retired: 0
+  open_problems_remaining_open:
+    - "Erdos Problem #142 ($10,000): convergence of sum 1/a_n implies arbitrary k-APs"
+    - "Quasipolynomial r_4(N) over Z"
+    - "Rudin's Conjecture on squares in arithmetic progressions"
+    - "Asymptotic container counting / optimal biased AP game constants / non-abelian phase boundary"
+    - "Quantitative inverse U^3/U^4 via purely entropic methods over Z"

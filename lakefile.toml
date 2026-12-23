@@ -1,0 +1,19 @@
+name = "frontier-split"
+version = "1.0.0"
+defaultTargets = ["FrontierSplit", "Challenge", "Solution"]
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[lean_lib]]
+name = "FrontierSplit"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "VerifyAxioms"

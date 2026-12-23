@@ -1,0 +1,105 @@
+'FrontierSplit.HypergraphContainers.kw_graph_container_theorem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrontierSplit.HypergraphContainers.subsets_nodup_card_le_pow2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrontierSplit.HypergraphContainers.container_family_counting_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrontierSplit.HypergraphContainers.bms3_hypergraph_container_theorem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrontierSplit.HypergraphContainers.yang_deferred_constraint_container_counting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrontierSplit.HypergraphContainers.yang_deferred_z7_ap3_c7_strict_gain' depends on axioms: [propext]
+'FrontierSplit.biased_game_exclusive' depends on axioms: [propext]
+'FrontierSplit.beck_biased_breaker_potential_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.beck_uniform_biased_breaker_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.erdos_selfridge_1973_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.beck_uniform_biased_maker_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.kap_pairDeg_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.kap_biased_breaker_win_all_nk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.kap_biased_maker_win_all_nk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.kap_biased_3ap_exact_transition_n5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.nonabelian_subgroup_coset_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.class2_commutator_order_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.sabatini_class2_abelian_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.heisGroup_isClass2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.heisGroup_nonabelian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.sabatini_heisenberg_all_moduli_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.sabatini_dihedral_all_m_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.nonabelian_eq_vs_prog_left_coset_S3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.kap_linear_supersat_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.supersat_edge_shockwave_N3_to_10' depends on axioms: [propext]
+'FrontierSplit.varnavides_all_k_quadratic_supersaturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.popular_difference_all_k_lower' depends on axioms: [propext, Quot.sound]
+'FrontierSplit.asymmetric_4ap_u3_decoupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.offdiag_4ap_overtake_z5' depends on axioms: [propext]
+'FrontierSplit.offdiag_4ap_const_eighth_all_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.offdiag_4ap_const_196th_all_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.nat_am_gm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.nat_weighted_am_gm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.exact_gibbs_kl_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.exact_mutual_info_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.exact_cmi_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.exact_loomis_whitney_3d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.entropic_u3_4ap_kl_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.entropic_u4_5ap_kl_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.linear_spectral_positivity_fails_4ap_z11' does not depend on any axioms
+'FrontierSplit.knapp_paraboloid_card_all_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.knapp_paraboloid_energy_all_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.knapp_paraboloid_ap3_all_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.knapp_isotropic4_concrete_p3_p5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.control_p1_pos_bms3_nonvacuous_z5_ap3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.control_p1_neg_indep_and_irref_necessity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.control_p2_pos_beck_breaker_and_maker_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrontierSplit.control_p2_neg_erdos_selfridge_sharp_at_2_pow_k_minus_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrontierSplit.control_p3_pos_heis2_and_s3_transfer_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrontierSplit.control_p3_neg_S3_not_class2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSplit.control_p4_pos_u3_decoupling_and_supersat_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrontierSplit.control_p4_neg_coprimality_needed_z6' does not depend on any axioms
+'FrontierSplit.control_p5_pos_knapp_both_mod4_regimes_and_lw_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FrontierSplit.control_p5_neg_knapp_p2_failure_and_gibbs_sum_necessity' does not depend on any axioms
+'Solution.solve_kleitman_winston_graph_container_and_counting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Solution.solve_balogh_morris_samotij_3uniform_scythe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.solve_yang_deferred_constraint_counting_and_z7_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Solution.solve_beck_biased_breaker_and_erdos_selfridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.solve_beck_biased_maker_pair_degree_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.solve_kap_biased_thresholds_all_nk_and_n5_transition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Solution.solve_sabatini_class2_abelian_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.solve_sabatini_heisenberg_and_dihedral_all_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.solve_nonabelian_eq_vs_prog_left_coset_s3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.solve_supersaturation_shockwave_and_linear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.solve_varnavides_all_k_quadratic_and_popular_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Solution.solve_asymmetric_4ap_u3_decoupling_and_offdiag_avoidance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Solution.solve_exact_zero_log_gibbs_cmi_and_loomis_whitney_3d' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Solution.solve_entropic_u3_u4_positivity_vs_linear_spectral_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Solution.solve_knapp_paraboloid_exact_energy_and_ap3_all_odd_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

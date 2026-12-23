@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you cite this formalization or white paper, please use the metadata below."
+title: "Hypergraph Containers, Biased Maker-Breaker Games, Class-2 Non-Abelian Transfer, Supersaturation Shockwaves, and Entropic U^3 / Knapp Paraboloid Identities in Zero-Mathlib Lean 4"
+type: software
+authors:
+  - family-names: "Donahue"
+    given-names: "Alexander Stephen"
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    affiliation: "Independent Researcher, Spokane, Washington, USA"
+    email: "0_0@0thernes.art"
+repository-code: "https://github.com/0thernes/erdos-142-containers-beck-sabatini-supersat-and-entropic-u3"
+url: "https://0thernes.art"
+license: "Apache-2.0"
+version: "1.0.0"
+date-released: "2026-12-23"
+keywords:
+  - "Erdos problem 142"
+  - "hypergraph containers"
+  - "Balogh-Morris-Samotij"
+  - "Maker-Breaker games"
+  - "Beck potential method"
+  - "non-abelian arithmetic progressions"
+  - "supersaturation"
+  - "Gowers uniformity norms"
+  - "Knapp paraboloid"
+  - "Lean 4"

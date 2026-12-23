@@ -1,0 +1,77 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "forbidden_axioms": [
+    "sorryAx",
+    "Lean.ofReduceBool",
+    "Lean.trustCompiler"
+  ],
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "targets": [
+    {
+      "spec": "Challenge.KleitmanWinstonGraphContainerAndCounting",
+      "proof": "Solution.solve_kleitman_winston_graph_container_and_counting"
+    },
+    {
+      "spec": "Challenge.BaloghMorrisSamotij3UniformScythe",
+      "proof": "Solution.solve_balogh_morris_samotij_3uniform_scythe"
+    },
+    {
+      "spec": "Challenge.YangDeferredConstraintCountingAndZ7StrictGain",
+      "proof": "Solution.solve_yang_deferred_constraint_counting_and_z7_gain"
+    },
+    {
+      "spec": "Challenge.BeckBiasedBreakerAndErdosSelfridge",
+      "proof": "Solution.solve_beck_biased_breaker_and_erdos_selfridge"
+    },
+    {
+      "spec": "Challenge.BeckBiasedMakerPairDegreeCriterion",
+      "proof": "Solution.solve_beck_biased_maker_pair_degree_criterion"
+    },
+    {
+      "spec": "Challenge.KapBiasedThresholdsAllNKAndN5Transition",
+      "proof": "Solution.solve_kap_biased_thresholds_all_nk_and_n5_transition"
+    },
+    {
+      "spec": "Challenge.SabatiniClass2AbelianTransfer",
+      "proof": "Solution.solve_sabatini_class2_abelian_transfer"
+    },
+    {
+      "spec": "Challenge.SabatiniHeisenbergAndDihedralAllModuli",
+      "proof": "Solution.solve_sabatini_heisenberg_and_dihedral_all_moduli"
+    },
+    {
+      "spec": "Challenge.NonAbelianEqVsProgLeftCosetS3",
+      "proof": "Solution.solve_nonabelian_eq_vs_prog_left_coset_s3"
+    },
+    {
+      "spec": "Challenge.SupersaturationShockwaveAndLinearBound",
+      "proof": "Solution.solve_supersaturation_shockwave_and_linear_bound"
+    },
+    {
+      "spec": "Challenge.VarnavidesAllKQuadraticAndPopularDifference",
+      "proof": "Solution.solve_varnavides_all_k_quadratic_and_popular_difference"
+    },
+    {
+      "spec": "Challenge.Asymmetric4ApU3DecouplingAndOffDiagAvoidance",
+      "proof": "Solution.solve_asymmetric_4ap_u3_decoupling_and_offdiag_avoidance"
+    },
+    {
+      "spec": "Challenge.ExactZeroLogGibbsCMIAndLoomisWhitney3D",
+      "proof": "Solution.solve_exact_zero_log_gibbs_cmi_and_loomis_whitney_3d"
+    },
+    {
+      "spec": "Challenge.EntropicU3U4PositivityVsLinearSpectralFailure",
+      "proof": "Solution.solve_entropic_u3_u4_positivity_vs_linear_spectral_failure"
+    },
+    {
+      "spec": "Challenge.KnappParaboloidExactEnergyAndAP3AllOddPrimes",
+      "proof": "Solution.solve_knapp_paraboloid_exact_energy_and_ap3_all_odd_primes"
+    }
+  ]
+}
